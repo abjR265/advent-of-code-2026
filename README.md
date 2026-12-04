@@ -1,4 +1,4 @@
-<img width="1227" height="1545" alt="image" src="https://github.com/user-attachments/assets/61d25a0e-8139-48ac-889a-94d1a08c8c51" /># Advent of Code 2026
+# Advent of Code 2026
 
 My solutions to [Advent of Code 2026](https://adventofcode.com/2026), in Python notebooks that run in Google Colab.
 
